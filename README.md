@@ -21,7 +21,7 @@
 <h2 align="center" >About Me</h2>
 <br/>
 
-- :school: I am a `Graduate` From Faculty of Science at Damanhour University and an ITI Data Engineering Track `Graduate`.
+- :school: I am a `Graduate` From Faculty of Science at Damanhour University and an `ITI Data Engineering Track` Graduate.
 - :technologist: Data Geek.
 - :student: I’m currently Studying `Big Data and Data Sceince` Diploma at `Nile University`.
 - :nerd_face: Always `learning new things`.
