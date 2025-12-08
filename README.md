@@ -96,20 +96,6 @@
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">📈 GitHub Stats</h2>
-
-
-<div align="center">
-  
-<img src="https://github-readme-stats.vercel.app/api?username=Gwidamo&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true" height="150" />
-<img src="https://streak-stats.demolab.com?user=Gwidamo&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gwidamo&layout=compact&card_width=320&theme=dark&hide_border=true" height="150" />
-
-</div>
-
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 <!--Snake Graph-->
 <div id="user-content-toc"><ul align="center"><summary><h3 align="center" style="display: inline-block">Watch a 🐍 Snake Eating my Contributions Graph</h3></summary></ul></div>
 <p align = "center"><img src = "https://github.com/i-godz/i-godz/blob/main/grid-snake.svg?" alt = "Snake Game"/></p>
