@@ -18,7 +18,7 @@
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h3 align="center" >About Me</h3>
+<h2 align="center" >About Me</h2>
 <br/>
 
 - :school: I am a `Graduate` From Faculty of Science at Damanhour University and an ITI Data Engineering Track `Graduate`.
@@ -30,6 +30,85 @@
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
+<h2 align="center">🛠️ Tech Stack </h2>
+
+<h3 align="center">Programming & Databases</h3>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" />
+</div>
+
+<h3 align="center">Data Engineering & Big Data</h3>
+
+<div align="center">
+
+  <!-- Snowflake -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Snowflake_Logo.svg" height="40" alt="snowflake logo"/>
+  <img width="12" />
+
+  <!-- Apache Spark -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="40" alt="spark logo"/>
+  <img width="12" />
+
+  <!-- Kafka -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="kafka logo"/>
+  <img width="12" />
+
+  <!-- Docker -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"/>
+  <img width="12" />
+
+  <!-- Airflow -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" height="40" alt="airflow logo"/>
+
+</div>
+
+
+
+<h3 align="center">BI, Analytics & Visualization</h3>
+
+<div align="center">
+  <img src="https://cdn.worldvectorlogo.com/logos/power-bi.svg" height="40" alt="powerbi" />
+  <img width="12" />
+  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" />
+</div>
+
+<h3 align="center">DevOps, Cloud & Tools</h3>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=github,gitlab" height="40" />
+  <img width="12" />
+  <img src="https://cdn.worldvectorlogo.com/logos/aws-2.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.worldvectorlogo.com/logos/microsoft-azure-3.svg" height="40" />
+</div>
+
+<!--horizontal divider(gradiant)-->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<h2 align="center">📈 GitHub Stats</h2>
+
+
+<div align="center">
+  
+<img src="https://github-readme-stats.vercel.app/api?username=abdelzaher56&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true" height="150" />
+<img src="https://streak-stats.demolab.com?user=abdelzaher56&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=abdelzaher56&layout=compact&card_width=320&theme=dark&hide_border=true" height="150" />
+
+</div>
+
+<!--horizontal divider(gradiant)-->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <!--Snake Graph-->
 <div id="user-content-toc"><ul align="center"><summary><h3 align="center" style="display: inline-block">Watch a 🐍 Snake Eating my Contributions Graph</h3></summary></ul></div>
