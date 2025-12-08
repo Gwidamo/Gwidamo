@@ -101,9 +101,9 @@
 
 <div align="center">
   
-<img src="https://github-readme-stats.vercel.app/api?username=abdelzaher56&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true" height="150" />
-<img src="https://streak-stats.demolab.com?user=abdelzaher56&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=abdelzaher56&layout=compact&card_width=320&theme=dark&hide_border=true" height="150" />
+<img src="https://github-readme-stats.vercel.app/api?username=Gwidamo&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true" height="150" />
+<img src="https://streak-stats.demolab.com?user=Gwidamo&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gwidamo&layout=compact&card_width=320&theme=dark&hide_border=true" height="150" />
 
 </div>
 
