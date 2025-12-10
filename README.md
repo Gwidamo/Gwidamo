@@ -58,6 +58,7 @@
 <a href="https://airflow.apache.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white" alt="Apache Airflow"/></a>
 <a href="https://nifi.apache.org/docs.html" target="_blank"><img src="https://img.shields.io/badge/Apache%20NiFi-72981B?style=for-the-badge&logo=apache-nifi&logoColor=white" alt="Apache NiFi"/></a>
 <a href="https://docs.getdbt.com/" target="_blank"><img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/></a>
+<a href="https://jupyter-notebook.readthedocs.io/en/stable/" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/></a>
 </p>
 
 <div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">📊 Big Data & Visualization</h2></summary></ul></div>
