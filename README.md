@@ -30,68 +30,62 @@
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">🛠️ Tech Stack </h2>
-
-<h3 align="center">Programming & Databases</h3>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" />
+<div id="user-content-toc">
+  <ul align="center">
+    <summary style="margin-bottom: 50px;">
+      <h1 style="display: inline-block">Tech Arsenal </h1>
+      <picture>
+        <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 40px>
+      </picture>
+    </summary>
+  </ul>
 </div>
 
-<h3 align="center">Data Engineering & Big Data</h3>
+<div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">👨‍💻 Programming & Databases</h2></summary></ul></div>
+<p align="center">
+<a href="https://docs.python.org/3/" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+<a href="https://dev.mysql.com/doc/" target="_blank"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/></a>
+<a href="https://learn.microsoft.com/en-us/sql/sql-server/" target="_blank"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/></a>
+<a href="https://www.postgresql.org/docs/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+<a href="https://www.mongodb.com/docs/" target="_blank"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/></a>
+<a href="https://cassandra.apache.org/doc/latest/" target="_blank"><img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apache-cassandra&logoColor=white" alt="Cassandra"/></a>
+</p>
 
-<div align="center">
+<div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">🛠️ Tools</h2></summary></ul></div>
+<p align="center">
+<a href="https://help.talend.com/" target="_blank"><img src="https://img.shields.io/badge/Talend-FF6D70?style=for-the-badge&logo=talend&logoColor=white" alt="Talend"/></a>
+<a href="https://learn.microsoft.com/en-us/sql/integration-services/" target="_blank"><img src="https://img.shields.io/badge/SSIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="SSIS"/></a>
+<a href="https://airflow.apache.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white" alt="Apache Airflow"/></a>
+<a href="https://nifi.apache.org/docs.html" target="_blank"><img src="https://img.shields.io/badge/Apache%20NiFi-72981B?style=for-the-badge&logo=apache-nifi&logoColor=white" alt="Apache NiFi"/></a>
+<a href="https://docs.getdbt.com/" target="_blank"><img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/></a>
+</p>
 
-  <!-- Snowflake -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Snowflake_Logo.svg" height="40" alt="snowflake logo"/>
-  <img width="12" />
+<div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">📊 Big Data & Visualization</h2></summary></ul></div>
+<p align="center">
+<a href="https://hadoop.apache.org/docs/stable/" target="_blank"><img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black" alt="Hadoop"/></a>
+<a href="https://hive.apache.org/" target="_blank"><img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apache-hive&logoColor=black" alt="Hive"/></a>
+<a href="https://spark.apache.org/docs/latest/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/></a>
+<a href="https://zookeeper.apache.org/" target="_blank"><img src="https://img.shields.io/badge/Zookeeper-F09520?style=for-the-badge&logo=apache&logoColor=white" alt="Zookeeper"/></a>
+<a href="https://kafka.apache.org/documentation/" target="_blank"><img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Kafka"/></a>
+<a href="https://learn.microsoft.com/en-us/power-bi/" target="_blank"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI"/></a>
+<a href="https://grafana.com/docs/" target="_blank"><img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/></a>
+</p>
 
-  <!-- Apache Spark -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="40" alt="spark logo"/>
-  <img width="12" />
+<div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">☁️ Cloud Platforms</h2></summary></ul></div>
+<p align="center">
+<a href="https://docs.aws.amazon.com/" target="_blank"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/></a>
+<a href="https://docs.snowflake.com/en/" target="_blank"><img src="https://img.shields.io/badge/Snowflake-56B9EB?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake"/></a>
+</p>
 
-  <!-- Kafka -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="kafka logo"/>
-  <img width="12" />
-
-  <!-- Docker -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"/>
-  <img width="12" />
-
-  <!-- Airflow -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" height="40" alt="airflow logo"/>
-
-</div>
-
-
-
-<h3 align="center">BI, Analytics & Visualization</h3>
-
-<div align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/power-bi.svg" height="40" alt="powerbi" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" />
-</div>
-
-<h3 align="center">DevOps, Cloud & Tools</h3>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github,gitlab" height="40" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/aws-2.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.worldvectorlogo.com/logos/microsoft-azure-3.svg" height="40" />
-</div>
+<div id="user-content-toc"><ul align="center"><summary><h2 style="display: inline-block">🚀 DevOps & Operating Systems</h2></summary></ul></div>
+<p align="center">
+<a href="https://docs.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
+<a href="https://www.linux.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/></a>
+<a href="https://www.gnu.org/software/bash/manual/" target="_blank"><img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash"/></a>
+<a href="https://www.jenkins.io/doc/" target="_blank"><img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/></a>
+<a href="https://git-scm.com/doc" target="_blank"><img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git"/></a>
+<a href="https://docs.github.com/" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
